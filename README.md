@@ -84,18 +84,9 @@ I dream big and believe that technology, especially programming, can change the 
 </h2>
 
 <p>
-<a href="https://www.linkedin.com/in/vanderlei-furtuna/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg">
-  <img height="48" src="assets/contact-linkedin-light.svg" alt="LinkedIn">
-</picture></a>
-<a href="mailto:furtunavanderlei@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg">
-  <img height="48" src="assets/contact-email-light.svg" alt="Email">
-</picture></a>
-<a href="https://www.instagram.com/vander_suncat/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-instagram-dark.svg">
-  <img height="48" src="assets/contact-instagram-light.svg" alt="Instagram">
-</picture></a>
+<a href="https://www.linkedin.com/in/vanderlei-furtuna/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img height="48" src="assets/contact-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:furtunavanderlei@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img height="48" src="assets/contact-email-light.svg" alt="Email"></picture></a>
+<a href="https://www.instagram.com/vander_suncat/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-instagram-dark.svg"><img height="48" src="assets/contact-instagram-light.svg" alt="Instagram"></picture></a>
 </p>
 
 <sub><img src="https://komarev.com/ghpvc/?username=vander-furtuna&color=f25a05&style=flat-square&label=profile+views" alt="Profile views"></sub>
