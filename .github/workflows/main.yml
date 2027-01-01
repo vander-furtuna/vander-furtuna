@@ -1,44 +1,45 @@
-name: generate animation
+name: profile images
 
 on:
-  # run automatically every 24 hours
   schedule:
-    - cron: "0 */24 * * *" 
-  
-  # allows to manually run the job at any time
+    - cron: "17 4 * * *"
   workflow_dispatch:
-  
-  # run on every push on the master branch
   push:
     branches:
-    - master
-    
-  
+      - main
+
+permissions:
+  contents: write
 
 jobs:
-  generate:
-    permissions: 
-      contents: write
+  render:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    
     steps:
-      # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
-      - name: generate github-contribution-grid-snake.svg
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # Totals and languages, read from GitHub's own API. Only public data.
+      - name: Draw the activity images
+        run: node scripts/render.mjs activity dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Draw the snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-          
-          
-      # push the content of <build_dir> to a branch
-      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
-      - name: push github-contribution-grid-snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+            dist/snake-light.svg?color_snake=#45556c&color_dots=#e9eef5,#f9dc7c,#f5b03a,#f5850f,#f25a05
+            dist/snake-dark.svg?color_snake=#d3dbe6&color_dots=#1a212b,#6e4308,#b0660a,#ee8a0c,#f2c70c
+
+      # The README reads these files from the output branch.
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
+          jekyll: false
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
