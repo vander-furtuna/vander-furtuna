@@ -1,0 +1,18 @@
+{
+  "interface": [
+    ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["React", "react"], ["Next.js", "nextdotjs"], ["Tailwind CSS", "tailwindcss"],
+    ["shadcn/ui", "shadcnui"], ["Motion", ""], ["Three.js", "threedotjs"], ["HTML", "html5"], ["CSS", "css"]
+  ],
+  "data and server": [
+    ["TanStack Query", "reactquery"], ["Zustand", ""], ["React Hook Form", "reacthookform"], ["Zod", "zod"], ["Node.js", "nodedotjs"],
+    ["NestJS", "nestjs"], ["Fastify", "fastify"], ["Firebase", "firebase"], ["Supabase", "supabase"], ["PostgreSQL", "postgresql"]
+  ],
+  "native": [
+    ["React Native", "react"], ["Expo", "expo"], ["Electron", "electron"], ["C++", "cplusplus"],
+    ["WinUI 3", ""], ["C", "c"], ["ESP32", "espressif"], ["Java", "openjdk"]
+  ],
+  "design and tools": [
+    ["Figma", "figma"], ["Git", "git"], ["pnpm", "pnpm"], ["Vite", "vite"],
+    ["Vitest", "vitest"], ["Playwright", ""], ["Docker", "docker"], ["Oxlint", "oxc"]
+  ]
+}
