@@ -5,6 +5,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const USER = process.env.GITHUB_REPOSITORY_OWNER ?? "vander-furtuna";
 const WIDTH = 410;
+// Empty space on the right, so two images side by side keep a gap and still stack flush left on a phone.
+const GAP = 20;
 const THEMES = {
   light: { deep: "#1d293d", ink: "#45556c", mute: "#5b6b83", guide: "#a9bbd3" },
   dark: { deep: "#f3f6fa", ink: "#d3dbe6", mute: "#9aa8bb", guide: "#46546a" },
@@ -48,7 +50,7 @@ const line = (y, color) => `<path d="M0 ${y}H${WIDTH}" stroke="${color}" stroke-
 function card({ name, title, height, theme, label, body }) {
   const [from, to] = GRADIENTS[name];
   const colors = THEMES[theme];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${height}" viewBox="0 0 ${WIDTH} ${height}" role="img" aria-label="${label}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH + GAP}" height="${height}" viewBox="0 0 ${WIDTH + GAP} ${height}" role="img" aria-label="${label}">
 <defs><linearGradient id="dot" x1="0" y1="1" x2="0" y2="0"><stop stop-color="${from}"/><stop offset="1" stop-color="${to}"/></linearGradient>
 <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="${height}" x2="0" y2="0"><stop stop-color="${from}"/><stop offset="1" stop-color="${to}"/></linearGradient></defs>
 ${dot(0, 27, 42)}${text(title, 18, 27, { size: 23, weight: 600, fill: colors.deep })}

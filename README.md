@@ -38,20 +38,20 @@ I dream big and believe that technology, especially programming, can change the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-interface-dark.svg">
-  <img width="360" src="assets/stack-interface-light.svg" alt="Interface: TypeScript, JavaScript, React, Next.js, Tailwind CSS, shadcn/ui, Motion, Three.js, HTML, CSS">
+  <img width="370" src="assets/stack-interface-light.svg" alt="Interface: TypeScript, JavaScript, React, Next.js, Tailwind CSS, shadcn/ui, Motion, Three.js, HTML, CSS">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-and-server-dark.svg">
-  <img align="right" width="360" src="assets/stack-data-and-server-light.svg" alt="Data and server: TanStack Query, Zustand, React Hook Form, Zod, Node.js, NestJS, Fastify, Firebase, Supabase, PostgreSQL">
+  <img width="370" src="assets/stack-data-and-server-light.svg" alt="Data and server: TanStack Query, Zustand, React Hook Form, Zod, Node.js, NestJS, Fastify, Firebase, Supabase, PostgreSQL">
 </picture>
 <br clear="all">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-native-dark.svg">
-  <img width="360" src="assets/stack-native-light.svg" alt="Native: React Native, Expo, Electron, C++, WinUI 3, C, ESP32, Java">
+  <img width="370" src="assets/stack-native-light.svg" alt="Native: React Native, Expo, Electron, C++, WinUI 3, C, ESP32, Java">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-design-and-tools-dark.svg">
-  <img align="right" width="360" src="assets/stack-design-and-tools-light.svg" alt="Design and tools: Figma, Git, pnpm, Vite, Vitest, Playwright, Docker, Oxlint">
+  <img width="370" src="assets/stack-design-and-tools-light.svg" alt="Design and tools: Figma, Git, pnpm, Vite, Vitest, Playwright, Docker, Oxlint">
 </picture>
 <br clear="all">
 
@@ -64,11 +64,11 @@ I dream big and believe that technology, especially programming, can change the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vander-furtuna/vander-furtuna/output/year-dark.svg">
-  <img width="360" src="https://raw.githubusercontent.com/vander-furtuna/vander-furtuna/output/year-light.svg" alt="Contributions in the last 12 months, active days and longest streak">
+  <img width="370" src="https://raw.githubusercontent.com/vander-furtuna/vander-furtuna/output/year-light.svg" alt="Contributions in the last 12 months, active days and longest streak">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vander-furtuna/vander-furtuna/output/languages-dark.svg">
-  <img align="right" width="360" src="https://raw.githubusercontent.com/vander-furtuna/vander-furtuna/output/languages-light.svg" alt="Public repositories by main language">
+  <img width="370" src="https://raw.githubusercontent.com/vander-furtuna/vander-furtuna/output/languages-light.svg" alt="Public repositories by main language">
 </picture>
 <br clear="all">
 <picture>
